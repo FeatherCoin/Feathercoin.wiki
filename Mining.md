@@ -13,7 +13,7 @@ http://p2pool.neoscrypt.de/
 When you have picked a pool, simply open a CMD prompt on your windows machine, and navigate to the folder you extracted nsgminer. Then run the following command:
 
 ```
-nsgminer -o stratum+tcp://IPADDRESS:PORT -u FTC_ADDRESS -p x
+nsgminer --neoscrypt -o stratum+tcp://IPADDRESS:PORT -u FTC_ADDRESS -p x
 ```
 
 After you do that, you should be up and running and mining FTC. 
